@@ -1,7 +1,5 @@
 <img width="1649" height="834" alt="pollyposter" src="https://github.com/user-attachments/assets/db1c400d-584c-4fe2-bbf5-2134a1f9838b" />
-Here you go!
 
----
 
 🎀 Polly Pocket Series
 A vintage-inspired AI art series — seven compacts, seven versions of me.
