@@ -38,3 +38,8 @@ OfTh3Sea
 ---
 
 Ready to upload! 🎀
+
+## Built with
+
+A creative play project, designed and directed by Merissa Fisher, built with AI assistance (Claude).
+
